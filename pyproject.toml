@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "llama-index-readers-getyoutubetranscript"
-version = "0.1.0"
+version = "0.1.1"
 description = "YouTube transcript reader for LlamaIndex: load YouTube video transcripts (optionally with timestamps) as Documents for RAG, via the GetYouTubeTranscript API. Works from cloud servers without proxies."
 readme = "README.md"
 requires-python = ">=3.10"
